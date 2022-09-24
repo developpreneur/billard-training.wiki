@@ -16,4 +16,5 @@ Une maquette des écrans, réalisé sur Figma, est disponible [ici](https://www.
 
 Vous trouverez le diagramme de classe dans le repository, dans le dossier [project-resources](https://github.com/Jintus-live-projects/billard-training/tree/feature/setup_ci_cd/project-resources).
 
-![class-diagram](https://user-images.githubusercontent.com/23578924/192107369-b777df99-4947-4b5a-a46d-6575f4335965.svg)
+![class-diagram](https://user-images.githubusercontent.com/23578924/192107445-8730c119-c8d4-4179-b046-4b69c22c92f5.svg)
+
