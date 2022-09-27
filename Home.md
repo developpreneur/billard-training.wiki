@@ -8,7 +8,7 @@ Dans un premier temps, l’application permettra uniquement la création et la c
 
 ## Ecrans
 
-Une maquette des écrans, réalisé sur Figma, est disponible [ici](https://www.figma.com/file/xdFP6jMm186Tujwdb8i8FD/Pool-Drill-Screen?node-id=0%3A1). Soyez indulgent, je ne suis pas UI Designer 😅 (en revanche si vous avez des compétences en design et souhaitez collaborer, contactez-moi 😁).
+Une maquette des écrans, réalisé sur Figma, est disponible [ici](https://www.figma.com/file/xdFP6jMm186Tujwdb8i8FD/Pool-Drill-Screen?node-id=0%3A1). Soyez indulgent, je ne suis pas UI Designer 😅 (en revanche si vous avez des compétences en design et souhaitez collaborer, [contactez-moi](https://discord.gg/k5Ejre7k) 😁).
 
 ### Architecture logicielle
 
